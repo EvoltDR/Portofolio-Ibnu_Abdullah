@@ -85,10 +85,12 @@ dt { font-weight: 650; }
 .photos span { position: absolute; inset: 0; display: grid; place-items: center; background: #12231fa6; color: #fff; font-size: 1.75rem; font-weight: 700; }
 .photos.n1 button { grid-column: 1 / -1; aspect-ratio: auto; max-height: 44rem; }
 .photos.n3 button { grid-column: span 2; aspect-ratio: auto; }
+.photos.n3 img { position: absolute; inset: 0; } /* tinggi mengikuti foto pertama */
 .photos.n3 button:first-child { grid-area: 1 / 1 / 3 / 5; aspect-ratio: 4 / 3; }
 /* Satu foto mendatar diikuti tiga foto tegak */
 .photos.n4:has(.tall):not(.all-tall) button:first-child { grid-column: 1 / -1; }
 .photos.n4:has(.tall):not(.all-tall) button:not(:first-child) { grid-column: span 2; aspect-ratio: 3 / 4; }
+.photos.n3.all-tall button, .photos.n3.all-tall button:first-child { grid-area: auto; grid-column: span 2; aspect-ratio: 3 / 4; }
 .photos.n4.all-tall button { aspect-ratio: 3 / 4; }
 .activity:first-child .n4.all-tall { grid-template-columns: repeat(12, 1fr); }
 .photos.n5 button:nth-child(n+3) { grid-column: span 2; }

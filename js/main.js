@@ -54,9 +54,9 @@ function photo({ src, width, height, alt, focus = "" }, eager) {
   return image;
 }
 
-function createActivity({ slug, date, category, place, title, text, photos = [] }) {
+function createActivity({ slug, date, category, place, title, text, photos = [], showDate = true }) {
   const { lang } = state;
-  const details = [formatDate(date), CATEGORIES[category]?.[lang], place?.[lang]].filter(Boolean).join(" · ");
+  const details = [showDate && formatDate(date), CATEGORIES[category]?.[lang], place?.[lang]].filter(Boolean).join(" · ");
   const paragraphs = [text[lang]].flat().map((paragraph) => el("p", { textContent: paragraph }));
   const viewable = photos.map(({ src, alt }) => ({ src, alt: alt[lang] }));
   const visible = photos.slice(0, MAX_PHOTOS);
@@ -102,7 +102,7 @@ function renderLatest() {
   if (!item) return;
   $("latest").href = `#${item.slug}`;
   $("latest").replaceChildren(photo(item.photos[item.cover ?? 0], true), el("span", {},
-    el("b", { textContent: `${TEXT[lang].latest}: ` }), `${item.title[lang]}, ${formatDate(item.date)}`));
+    el("b", { textContent: `${TEXT[lang].latest}: ` }), [item.title[lang], item.showDate !== false && formatDate(item.date)].filter(Boolean).join(", ")));
 }
 
 function renderPairs(list, pairs) {

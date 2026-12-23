@@ -1,6 +1,6 @@
 // Kegiatan yang tampil di web. Untuk menambah: simpan foto di images/<nama-kegiatan>/,
 // lalu tambahkan satu blok { ... } di daftar ini. Urutannya diatur otomatis dari tanggal terbaru.
-// date: "2026-02" atau "2026-02-27". category: salah satu kunci di CATEGORIES.
+// date: "2026-02" atau "2026-02-27". showDate: false menyembunyikan tanggal yang belum pasti. category: salah satu kunci di CATEGORIES.
 const CATEGORIES = {
   work: { id: "Pekerjaan", en: "Work" },
   learning: { id: "Belajar", en: "Learning" },
@@ -48,6 +48,51 @@ const ACTIVITIES = [
       { src: "images/mandarin/kelas-mandarin-1.jpg", width: 1600, height: 1200, alt: { id: "Foto bersama peserta di depan spanduk Induksi Center Dexin", en: "Group photo in front of the Induksi Center Dexin banner" } },
       { src: "images/mandarin/kelas-mandarin-2.jpg", width: 1600, height: 1200, alt: { id: "Para peserta berseragam kerja mengacungkan jempol", en: "The group in work uniforms giving a thumbs up" } },
       { src: "images/mandarin/kelas-mandarin-3.jpg", width: 1600, height: 1200, alt: { id: "Para peserta bergaya santai sambil menunjuk ke tengah", en: "The group in a playful pose, pointing to the center" } },
+    ],
+  },
+  {
+    slug: "ulang-tahun-bulanan",
+    date: "2025-12-18",
+    category: "community",
+    place: { id: "Morowali, Sulawesi Tengah", en: "Morowali, Central Sulawesi" },
+    title: { id: "Ulang tahun bulanan, ruang diskusi bersama pimpinan", en: "Monthly birthdays, and a table to talk with our manager" },
+    text: {
+      id: [
+        "Setiap bulan, Departemen Digital Intelligence merayakan ulang tahun anggotanya, dipimpin langsung oleh manajer departemen.",
+        "Setelah lilin ditiup, meja yang sama menjadi tempat membahas pekerjaan yang sedang berjalan. Dari pertemuan seperti ini, pimpinan dan tim menjadi lebih dekat, dan masalah kerja lebih mudah dibicarakan.",
+      ],
+      en: [
+        "Every month, the Digital Intelligence Department celebrates its members’ birthdays, led by the department manager.",
+        "Once the candles are out, the same table becomes a place to go over the work in progress. Gatherings like this bring managers and the team closer, and make problems at work easier to raise.",
+      ],
+    },
+    photos: [
+      { src: "images/ulang-tahun-2025/ulang-tahun-1.jpg", width: 1600, height: 901, focus: "100% 50%", alt: { id: "Rekan yang berulang tahun memegang lilin di meja rapat", en: "Birthday colleagues holding candles at the meeting table" } },
+      { src: "images/ulang-tahun-2025/ulang-tahun-2.jpg", width: 1280, height: 960, alt: { id: "Tiga rekan bermahkota kertas di depan kue ulang tahun", en: "Three colleagues in paper crowns by the birthday cake" } },
+      { src: "images/ulang-tahun-2025/ulang-tahun-3.jpg", width: 961, height: 1280, focus: "50% 60%", alt: { id: "Tim berkumpul mengelilingi meja rapat", en: "The team gathered around the meeting table" } },
+    ],
+  },
+  {
+    slug: "pelatihan-otdr",
+    date: "2025-12", // perkiraan untuk urutan saja, bulannya belum dipastikan
+    showDate: false,
+    category: "learning",
+    place: { id: "Morowali, Sulawesi Tengah", en: "Morowali, Central Sulawesi" },
+    title: { id: "Membaca redaman fiber optic dengan OTDR", en: "Reading fiber optic loss with an OTDR" },
+    text: {
+      id: [
+        "Kabel fiber optic bisa terlihat baik-baik saja, padahal sinyalnya melemah di tengah jalan. OTDR membantu menemukan di titik mana itu terjadi.",
+        "Dalam pelatihan ini saya belajar memakai OTDR untuk memeriksa redaman pada kabel optik, lewat simulasi pengecekan dan bimbingan langsung dari senior.",
+      ],
+      en: [
+        "A fiber optic cable can look perfectly fine while its signal fades partway along. An OTDR helps find the point where that happens.",
+        "In this training I learned to use an OTDR to check signal loss in optical cable, through simulated checks and direct guidance from a senior colleague.",
+      ],
+    },
+    photos: [
+      { src: "images/otdr/otdr-1.jpg", width: 1351, height: 1600, alt: { id: "Mempelajari layar OTDR yang tersambung ke kabel fiber optic", en: "Studying the screen of an OTDR connected to a fiber optic cable" } },
+      { src: "images/otdr/otdr-2.jpg", width: 1200, height: 1600, alt: { id: "Senior membimbing penggunaan OTDR", en: "A senior colleague guiding the use of the OTDR" } },
+      { src: "images/otdr/otdr-3.jpg", width: 1200, height: 1600, alt: { id: "Pengecekan kabel optik dengan OTDR, dilihat dari atas", en: "Checking optical cable with the OTDR, seen from above" } },
     ],
   },
   {
