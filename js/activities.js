@@ -74,7 +74,7 @@ const ACTIVITIES = [
   },
   {
     slug: "pelatihan-otdr",
-    date: "2025-12", // perkiraan untuk urutan saja, bulannya belum dipastikan
+    date: "2026-01", // untuk urutan saja: setelah 18 Desember 2025, tanggal pastinya belum diketahui
     showDate: false,
     category: "learning",
     place: { id: "Morowali, Sulawesi Tengah", en: "Morowali, Central Sulawesi" },
