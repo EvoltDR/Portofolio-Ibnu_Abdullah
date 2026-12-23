@@ -59,7 +59,7 @@ function createActivity({ slug, date, category, place, title, text, photos = [] 
   const viewable = photos.map(({ src, alt }) => ({ src, alt: alt[lang] }));
   const visible = photos.slice(0, MAX_PHOTOS);
   const grid = el("div", { className: `photos n${visible.length}` }, ...visible.map((item, index) => {
-    const button = el("button", { type: "button" }, photo(item));
+    const button = el("button", { type: "button", className: item.height > item.width ? "tall" : "" }, photo(item));
     button.setAttribute("aria-label", `${TEXT[lang].openPhoto}: ${item.alt[lang]}`);
     const rest = photos.length - MAX_PHOTOS;
     if (rest > 0 && index === MAX_PHOTOS - 1) button.append(el("span", { textContent: `+${rest}` }));
