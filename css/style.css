@@ -34,7 +34,7 @@ section { padding: clamp(3.5rem, 7vw, 6.5rem) var(--gutter); scroll-margin-top: 
 .button:hover { background: var(--green); }
 .plain { display: inline-flex; align-items: center; min-height: 48px; font-weight: 650; }
 
-.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.75rem var(--gutter); background: var(--orange); }
+.top { position: relative; margin-bottom: -1px; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.75rem var(--gutter); background: var(--orange); }
 .top nav { display: flex; gap: clamp(1rem, 2.6vw, 2.25rem); overflow-x: auto; scrollbar-width: none; }
 .top nav a { flex: none; padding: 0.65rem 0; font-weight: 600; text-decoration: none; }
 .top nav a:hover { text-decoration: underline; }
