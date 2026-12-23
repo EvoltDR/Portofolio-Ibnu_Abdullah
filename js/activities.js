@@ -10,6 +10,30 @@ const CATEGORIES = {
 
 const ACTIVITIES = [
   {
+    slug: "gala-imlek-2026",
+    date: "2026-02",
+    category: "work",
+    place: { id: "Morowali, Sulawesi Tengah", en: "Morowali, Central Sulawesi" },
+    title: { id: "Di balik panggung Gala Imlek 2026", en: "Behind the stage at the 2026 Lunar New Year Gala" },
+    text: {
+      id: [
+        "Penonton melihat panggungnya, saya bekerja di baliknya. Pada Gala Tahun Baru Imlek PT Dexin Steel Indonesia, saya menjadi operator di belakang layar dan membantu mengurus sound system serta lighting.",
+        "Pekerjaan ini jarang terlihat, tetapi langsung terasa kalau meleset: suara harus terdengar jelas, dan cahaya harus menyala pada waktunya.",
+      ],
+      en: [
+        "The audience saw the stage, I worked behind it. At PT Dexin Steel Indonesia’s Lunar New Year Gala, I was a backstage operator, helping run the sound system and lighting.",
+        "It is work people rarely see but notice at once when it slips: the sound has to be clear, and the lights have to come on at the right moment.",
+      ],
+    },
+    // focus: bagian foto yang harus tetap terlihat kalau foto terpotong (mendatar, tegak)
+    photos: [
+      { src: "images/imlek-2026/gala-imlek-1.jpg", width: 1200, height: 1600, focus: "50% 5%", alt: { id: "Ibnu dan rekan operator di samping meja mixer", en: "Ibnu and a fellow operator beside the mixing console" } },
+      { src: "images/imlek-2026/gala-imlek-2.jpg", width: 960, height: 1280, alt: { id: "Pengisi acara dan tim di panggung gala", en: "Performers and crew on stage at the gala" } },
+      { src: "images/imlek-2026/gala-imlek-3.jpg", width: 1200, height: 1600, alt: { id: "Di depan layar panggung Gala Tahun Baru Imlek Dexin", en: "In front of the stage screen at the Dexin Lunar New Year Gala" } },
+      { src: "images/imlek-2026/gala-imlek-4.jpg", width: 1200, height: 1600, alt: { id: "Ibnu memegang angpau di bawah lampion", en: "Ibnu holding a red envelope under a lantern" } },
+    ],
+  },
+  {
     slug: "mandarin-dexin",
     date: "2026-02",
     category: "learning",

@@ -48,8 +48,10 @@ function formatDate(date) {
   }).format(new Date(year, month - 1, day || 1));
 }
 
-function photo({ src, width, height, alt }, eager) {
-  return el("img", { loading: eager ? "eager" : "lazy", width, height, alt: alt[state.lang], src });
+function photo({ src, width, height, alt, focus = "" }, eager) {
+  const image = el("img", { loading: eager ? "eager" : "lazy", width, height, alt: alt[state.lang], src });
+  image.style.objectPosition = focus;
+  return image;
 }
 
 function createActivity({ slug, date, category, place, title, text, photos = [] }) {
@@ -58,7 +60,7 @@ function createActivity({ slug, date, category, place, title, text, photos = [] 
   const paragraphs = [text[lang]].flat().map((paragraph) => el("p", { textContent: paragraph }));
   const viewable = photos.map(({ src, alt }) => ({ src, alt: alt[lang] }));
   const visible = photos.slice(0, MAX_PHOTOS);
-  const grid = el("div", { className: `photos n${visible.length}` }, ...visible.map((item, index) => {
+  const grid = el("div", { className: `photos n${visible.length}${visible.every(({ width, height }) => height > width) ? " all-tall" : ""}` }, ...visible.map((item, index) => {
     const button = el("button", { type: "button", className: item.height > item.width ? "tall" : "" }, photo(item));
     button.setAttribute("aria-label", `${TEXT[lang].openPhoto}: ${item.alt[lang]}`);
     const rest = photos.length - MAX_PHOTOS;
