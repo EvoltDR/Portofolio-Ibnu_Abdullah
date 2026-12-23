@@ -123,7 +123,8 @@ const CONFIG = {
     en: "Have a question or a job opportunity? Get in touch.",
   },
 
-  // Tautan GitHub muncul otomatis. Contoh isi lain:
-  // { label: "Email", url: "mailto:nama@contoh.com" },
-  links: [],
+  // Tautan GitHub muncul otomatis.
+  links: [
+    { label: "ibnua846@gmail.com", url: "mailto:ibnua846@gmail.com" },
+  ],
 };
