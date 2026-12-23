@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ibnu Abdullah | Portofolio</title>
+  <meta name="description" content="Portofolio Ibnu Abdullah, IT Support &amp; Hardware">
+  <meta name="theme-color" content="#ff9ccb">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><path fill='%230b4f3c' d='M0 0h10v10H0z'/><path fill='%23ff9ccb' d='M0 10A10 10 0 0 1 10 0v10z'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..125,500..900&family=Instrument+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-t="skip"></a>
+
+  <header class="top">
+    <nav aria-label="Menu">
+      <a href="#about" data-t="navAbout"></a>
+      <a href="#experience" data-t="navExperience"></a>
+      <a href="#projects" data-t="navProjects"></a>
+      <a href="#gallery" data-t="navGallery"></a>
+      <a href="#contact" data-t="navContact"></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Bahasa / Language">
+      <button type="button" data-lang="id" lang="id" aria-label="Bahasa Indonesia">ID</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1 id="name"></h1>
+      <div class="hero-row">
+        <p class="tagline" id="tagline"></p>
+        <button type="button" class="button" id="shuffle" data-t="shuffle"></button>
+      </div>
+      <div class="tiles" id="tiles" aria-hidden="true"></div>
+    </section>
+
+    <section class="about" id="about">
+      <h2 data-t="aboutTitle"></h2>
+      <div>
+        <div class="prose" id="about-text"></div>
+        <dl id="facts"></dl>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <h2 data-t="experienceTitle"></h2>
+      <div class="jobs" id="jobs"></div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div>
+        <h2 data-t="skillsTitle"></h2>
+        <dl id="skill-list"></dl>
+      </div>
+      <div>
+        <h2 data-t="certificatesTitle"></h2>
+        <ul class="certificates" id="certificates"></ul>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="section-head">
+        <h2 data-t="projectsTitle"></h2>
+        <a class="button" id="all-repos" data-t="allRepos" hidden></a>
+      </div>
+      <p class="status" id="status" role="status"></p>
+      <ul class="cards" id="cards"></ul>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <h2 data-t="galleryTitle"></h2>
+      <div id="albums"></div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 data-t="contactTitle"></h2>
+      <p id="contact-text"></p>
+      <ul class="links" id="links"></ul>
+    </section>
+  </main>
+
+  <noscript><p class="noscript">Aktifkan JavaScript untuk melihat halaman ini. / Please enable JavaScript to view this page.</p></noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/tiles.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
