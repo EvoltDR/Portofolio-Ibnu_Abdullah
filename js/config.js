@@ -17,8 +17,8 @@ const CONFIG = {
   role: { id: "IT Support & Hardware", en: "IT Support & Hardware" },
 
   intro: {
-    id: "Saya merawat komputer, printer, dan jaringan supaya orang lain bisa terus bekerja. Terakhir 15 bulan di pabrik baja PT Dexin Steel Indonesia, dengan 60+ perbaikan PC.",
-    en: "I keep computers, printers, and networks running so other people can get on with their work. Most recently 15 months at the PT Dexin Steel Indonesia steel plant, with 60+ PC repairs.",
+    id: "Komputer mati, printer macet, jaringan putus: di situlah pekerjaan saya dimulai. Selama 15 bulan di pabrik baja PT Dexin Steel Indonesia, saya menyelesaikan 60+ perbaikan PC supaya orang lain bisa kembali bekerja.",
+    en: "Dead computers, stuck printers, dropped networks: that is where my work begins. In 15 months at the PT Dexin Steel Indonesia steel plant, I completed 60+ PC repairs so other people could get back to theirs.",
   },
 
   facts: [
@@ -39,17 +39,17 @@ const CONFIG = {
       },
       points: {
         id: [
-          "Menyelesaikan 60+ perbaikan PC, termasuk instalasi Windows dan penyiapan perangkat kerja karyawan.",
-          "Mempercepat komputer lambat dengan menambah RAM, mengganti HDD ke SSD, dan cloning data tanpa menghapus file operasional.",
-          "Mendiagnosis PC yang mati mendadak lewat pemeriksaan kelistrikan, pembongkaran unit, dan pengujian tiap komponen.",
-          "Memperbaiki printer Epson: head print, cartridge, sensor kertas/encoder, dan driver.",
-          "Menyiapkan router WiFi dan kabel LAN, serta membantu tim jaringan memasang fiber optic, switch, dan CCTV/NVR.",
+          "Menyelesaikan 60+ perbaikan PC, dari instalasi Windows sampai menyiapkan perangkat kerja karyawan.",
+          "Membuat komputer lambat kembali gesit dengan menambah RAM, mengganti HDD ke SSD, dan melakukan cloning data tanpa menghapus file operasional.",
+          "Melacak penyebab PC mati mendadak lewat pemeriksaan kelistrikan, pembongkaran unit, dan pengujian komponen satu per satu.",
+          "Memperbaiki printer Epson sampai ke bagian dalamnya: head print, cartridge, sensor kertas/encoder, dan driver.",
+          "Melakukan setup dasar router WiFi dan kabel LAN, serta membantu tim jaringan memasang fiber optic, switch, dan CCTV/NVR.",
         ],
         en: [
-          "Completed 60+ PC repairs, including Windows installation and setting up employee workstations.",
-          "Sped up slow computers by adding RAM, replacing HDDs with SSDs, and cloning data without deleting operational files.",
-          "Diagnosed PCs that shut down suddenly through electrical checks, disassembly, and testing each component.",
-          "Repaired Epson printers: print heads, cartridges, paper/encoder sensors, and drivers.",
+          "Completed 60+ PC repairs, from Windows installation to setting up employee workstations.",
+          "Brought slow computers back up to speed by adding RAM, replacing HDDs with SSDs, and cloning data without deleting operational files.",
+          "Traced why PCs shut down suddenly through electrical checks, disassembly, and testing components one by one.",
+          "Repaired Epson printers down to the inside: print heads, cartridges, paper/encoder sensors, and drivers.",
           "Did basic WiFi router and LAN cable setup, and helped the network team install fiber optics, switches, and CCTV/NVR.",
         ],
       },
@@ -61,12 +61,12 @@ const CONFIG = {
       period: { id: "Juli 2023 – September 2023", en: "July 2023 – September 2023" },
       points: {
         id: [
-          "Merawat komputer dan memberi dukungan teknis selama Computer Assisted Test (CAT).",
-          "Menangani gangguan hardware dan jaringan agar operasional kantor tetap berjalan.",
-          "Menginput dan merekap data administrasi dengan Microsoft Excel dan Word.",
+          "Menjaga komputer siap pakai dan memberi dukungan teknis selama Computer Assisted Test (CAT).",
+          "Menangani gangguan hardware dan jaringan supaya kegiatan kantor tetap berjalan.",
+          "Menginput dan merapikan rekap data administrasi dengan Microsoft Excel dan Word.",
         ],
         en: [
-          "Maintained computers and provided technical support during the Computer Assisted Test (CAT).",
+          "Kept computers ready for use and provided technical support during the Computer Assisted Test (CAT).",
           "Handled hardware and network problems to keep the office running.",
           "Entered and summarized administrative data in Microsoft Excel and Word.",
         ],
@@ -92,19 +92,19 @@ const CONFIG = {
   projects: [
     {
       title: { id: "Windows Network Fix Tool", en: "Windows Network Fix Tool" },
-      description: { id: "Program untuk memperbaiki pengaturan IPv4 dan DHCP pada komputer Windows.", en: "A program that repairs IPv4 and DHCP settings on Windows computers." },
+      description: { id: "Program untuk membereskan pengaturan IPv4 dan DHCP yang bermasalah di komputer Windows.", en: "A program that sorts out faulty IPv4 and DHCP settings on Windows computers." },
       language: "Python",
     },
     {
       title: { id: "Deteksi ekspresi wajah", en: "Facial expression detection" },
-      description: { id: "Tugas akhir: evaluasi model transfer learning VGG16 untuk deteksi ekspresi wajah secara real-time.", en: "Final-year project: evaluating a VGG16 transfer learning model for real-time facial expression detection." },
+      description: { id: "Tugas akhir saya: menguji seberapa baik model transfer learning VGG16 mengenali ekspresi wajah secara real-time.", en: "My final-year project: testing how well a VGG16 transfer learning model recognizes facial expressions in real time." },
       language: "VGG16",
     },
   ],
 
   contactText: {
-    id: "Ada lowongan, pekerjaan, atau pertanyaan soal komputer dan jaringan? Kirim email, saya baca sendiri.",
-    en: "Have a vacancy, a job, or a question about computers and networks? Send an email, I read them myself.",
+    id: "Punya lowongan, pekerjaan, atau komputer yang sedang rewel? Ceritakan lewat email. Saya sendiri yang membacanya.",
+    en: "Have a vacancy, a job, or a computer that is acting up? Tell me about it by email. I read every message myself.",
   },
   email: "ibnua846@gmail.com",
 };

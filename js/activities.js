@@ -10,6 +10,33 @@ const CATEGORIES = {
 
 const ACTIVITIES = [
   {
+    slug: "sampai-jumpa-dexin",
+    date: "2026-08", // untuk urutan saja: akhir masa kerja menurut CV, tanggal makan bersamanya belum pasti
+    showDate: false,
+    cover: 1,
+    category: "community",
+    place: { id: "Morowali, Sulawesi Tengah", en: "Morowali, Central Sulawesi" },
+    title: { id: "Sampai jumpa, Dexin", en: "Until we meet again, Dexin" },
+    text: {
+      id: [
+        "Satu meja panjang, rekan satu departemen, dan teman-teman dari divisi lain. Kebersamaan ini menjadi kenangan terakhir yang saya simpan dari PT Dexin Steel Indonesia, hingga akhirnya saya memutuskan untuk mengundurkan diri.",
+        "Setelah 15 bulan, saya pamit untuk melangkah ke tahap berikutnya dalam karier saya. Saya membawa pulang banyak pelajaran, dan teman-teman yang membuat pekerjaan berat terasa lebih ringan.",
+        "Saya sangat bangga pernah berada di sini. Jika suatu saat takdir mempertemukan kita kembali, saya berharap bisa berkontribusi lagi untuk perusahaan ini.",
+      ],
+      en: [
+        "One long table, colleagues from my department, and friends from other divisions. This is the last memory I keep from PT Dexin Steel Indonesia, before I finally decided to resign.",
+        "After 15 months, I said goodbye to take the next step in my career. I took home a lot of lessons, and friends who made the heavy work feel lighter.",
+        "I am very proud to have been part of this place. If fate brings us together again, I hope to contribute to this company once more.",
+      ],
+    },
+    photos: [
+      { src: "images/perpisahan/perpisahan-1.jpg", width: 1600, height: 1200, focus: "50% 60%", alt: { id: "Makan bersama rekan satu departemen dan teman dari divisi lain", en: "Sharing a meal with department colleagues and friends from other divisions" } },
+      { src: "images/perpisahan/perpisahan-2.jpg", width: 1600, height: 900, focus: "42% 50%", alt: { id: "Ibnu dan seorang rekan menunjuk ke arah kamera", en: "Ibnu and a colleague pointing at the camera" } },
+      { src: "images/perpisahan/perpisahan-3.jpg", width: 1200, height: 1600, focus: "50% 62%", alt: { id: "Rekan-rekan berseragam Dexin duduk di meja panjang", en: "Colleagues in Dexin uniforms around the long table" } },
+      { src: "images/perpisahan/perpisahan-4.jpg", width: 1200, height: 1600, focus: "50% 75%", alt: { id: "Ibnu berseragam kerja di depan cermin lift", en: "Ibnu in work uniform in an elevator mirror" } },
+    ],
+  },
+  {
     slug: "cctv-fiber-optic",
     date: "2026-08",
     cover: 1,
@@ -18,12 +45,12 @@ const ACTIVITIES = [
     title: { id: "Turun ke lapangan: CCTV dan fiber optic", en: "Out in the field: CCTV and fiber optics" },
     text: {
       id: [
-        "Tidak semua pekerjaan IT selesai di depan layar. Di area pabrik, saya membantu tim IT lapangan memasang CCTV dan menarik kabel fiber optic.",
-        "Kadang kabelnya lewat jauh di atas kepala, kadang di bawah lantai. Di sini helm, masker, dan sarung tangan sama pentingnya dengan alat kerja.",
+        "Tidak semua pekerjaan IT selesai di depan layar. Ada hari ketika saya meninggalkan meja, memakai helm, lalu membantu tim IT lapangan memasang CCTV dan menarik kabel fiber optic di area pabrik.",
+        "Kabelnya kadang melintas jauh di atas kepala, kadang bersembunyi di bawah lantai. Dari sini saya melihat sendiri kerja di balik satu gambar CCTV atau koneksi yang stabil, dan mengapa alat pelindung sama pentingnya dengan alat kerja.",
       ],
       en: [
-        "Not all IT work gets done in front of a screen. Around the plant, I helped the field IT team install CCTV and pull fiber optic cable.",
-        "Sometimes the cable runs high overhead, sometimes under the floor. Out here a helmet, mask, and gloves matter as much as the tools.",
+        "Not all IT work gets done in front of a screen. Some days I left my desk, put on a helmet, and helped the field IT team install CCTV and pull fiber optic cable around the plant.",
+        "The cable sometimes runs high overhead and sometimes hides under the floor. Out here I saw for myself the work behind a single CCTV picture or a stable connection, and why protective gear matters as much as the tools.",
       ],
     },
     photos: [
@@ -39,10 +66,10 @@ const ACTIVITIES = [
     showDate: false,
     category: "work",
     place: { id: "Morowali, Sulawesi Tengah", en: "Morowali, Central Sulawesi" },
-    title: { id: "Memperbaiki printer Epson, dari pengecekan sampai testing", en: "Repairing Epson printers, from first check to final test" },
+    title: { id: "Menghidupkan kembali printer Epson", en: "Bringing Epson printers back to work" },
     text: {
-      id: "Satu printer yang macet bisa menahan pekerjaan banyak orang. Karena itu saya menangani perbaikan printer Epson dari awal sampai akhir: memeriksa sumber masalahnya, membongkar bagian yang perlu dibersihkan atau disetel, lalu mengetesnya sebelum dipakai lagi.",
-      en: "One stuck printer can hold up a lot of people. That is why I handled Epson printer repairs from start to finish: finding the source of the problem, opening up the parts that needed cleaning or adjusting, then testing the printer before it went back into use.",
+      id: "Satu printer yang macet bisa menahan pekerjaan banyak orang. Saya menangani perbaikannya dari awal sampai akhir: mencari sumber masalah, membongkar bagian yang perlu dibersihkan atau disetel, lalu mengetesnya. Pekerjaan baru saya anggap selesai kalau printernya siap dipakai lagi.",
+      en: "One stuck printer can hold up a lot of people. I handled the repairs from start to finish: tracing the problem, opening up the parts that needed cleaning or adjusting, then testing the printer. I only call the job done when the printer is ready to use again.",
     },
     photos: [
       { src: "images/printer-epson/printer-1.jpg", width: 1600, height: 1200, alt: { id: "Ibnu membongkar printer Epson di ruang kerja", en: "Ibnu opening up an Epson printer in the workshop" } },
@@ -57,12 +84,12 @@ const ACTIVITIES = [
     title: { id: "Di balik panggung Gala Imlek 2026", en: "Behind the stage at the 2026 Lunar New Year Gala" },
     text: {
       id: [
-        "Penonton melihat panggungnya, saya bekerja di baliknya. Pada Gala Tahun Baru Imlek PT Dexin Steel Indonesia, saya menjadi operator di belakang layar dan membantu mengurus sound system serta lighting.",
-        "Pekerjaan ini jarang terlihat, tetapi langsung terasa kalau meleset: suara harus terdengar jelas, dan cahaya harus menyala pada waktunya.",
+        "Saat semua mata tertuju ke panggung, saya berada di balik meja kontrol. Pada Gala Tahun Baru Imlek PT Dexin Steel Indonesia, saya bertugas sebagai operator di belakang layar dan membantu mengurus sound system serta lighting.",
+        "Kalau semuanya lancar, tidak ada yang menyadari pekerjaan ini. Justru itu tujuannya: suara terdengar jelas, cahaya menyala pada waktunya, dan penonton tinggal menikmati acara.",
       ],
       en: [
-        "The audience saw the stage, I worked behind it. At PT Dexin Steel Indonesia’s Lunar New Year Gala, I was a backstage operator, helping run the sound system and lighting.",
-        "It is work people rarely see but notice at once when it slips: the sound has to be clear, and the lights have to come on at the right moment.",
+        "While all eyes were on the stage, I was behind the control desk. At PT Dexin Steel Indonesia’s Lunar New Year Gala, I was a backstage operator, helping run the sound system and lighting.",
+        "When everything goes well, nobody notices this work. That is the point: the sound is clear, the lights come on at the right moment, and the audience simply enjoys the show.",
       ],
     },
     // focus: bagian foto yang harus tetap terlihat kalau foto terpotong (mendatar, tegak)
@@ -78,10 +105,10 @@ const ACTIVITIES = [
     date: "2026-02",
     category: "learning",
     place: { id: "Morowali, Sulawesi Tengah", en: "Morowali, Central Sulawesi" },
-    title: { id: "Belajar bahasa Mandarin di Dexin", en: "Learning Mandarin at Dexin" },
+    title: { id: "Belajar bahasa Mandarin bersama rekan kerja", en: "Learning Mandarin with my coworkers" },
     text: {
-      id: "Selama bekerja di PT Dexin Steel Indonesia, saya ikut belajar bahasa Mandarin dari materi HSK 1 hingga HSK 2 bersama rekan-rekan kerja.",
-      en: "While working at PT Dexin Steel Indonesia, I studied Mandarin from HSK 1 through HSK 2 material together with my coworkers.",
+      id: "Bahasa Mandarin dekat dengan keseharian di PT Dexin Steel Indonesia, jadi saya ikut mempelajarinya. Bersama rekan-rekan kerja, saya memulai dari materi HSK 1 dan melanjutkan hingga HSK 2. Belajarnya serius, foto bersamanya tidak selalu.",
+      en: "Mandarin is close to daily life at PT Dexin Steel Indonesia, so I joined in and studied it. Together with my coworkers, I started with HSK 1 material and continued through HSK 2. The studying was serious, the group photos not always.",
     },
     cover: 1, // foto untuk bagian atas halaman, dihitung dari 0
     photos: [
@@ -98,12 +125,12 @@ const ACTIVITIES = [
     title: { id: "Ulang tahun bulanan, ruang diskusi bersama pimpinan", en: "Monthly birthdays, and a table to talk with our manager" },
     text: {
       id: [
-        "Setiap bulan, Departemen Digital Intelligence merayakan ulang tahun anggotanya, dipimpin langsung oleh manajer departemen.",
-        "Setelah lilin ditiup, meja yang sama menjadi tempat membahas pekerjaan yang sedang berjalan. Dari pertemuan seperti ini, pimpinan dan tim menjadi lebih dekat, dan masalah kerja lebih mudah dibicarakan.",
+        "Sebulan sekali, meja rapat Departemen Digital Intelligence berubah fungsi: ada kue, lilin, dan rekan-rekan yang berulang tahun. Perayaannya dipimpin langsung oleh manajer departemen.",
+        "Setelah lilin ditiup, obrolan mengalir ke pekerjaan yang sedang berjalan. Di momen seperti ini jarak antara pimpinan dan tim terasa lebih dekat, dan masalah kerja lebih mudah dibicarakan.",
       ],
       en: [
-        "Every month, the Digital Intelligence Department celebrates its members’ birthdays, led by the department manager.",
-        "Once the candles are out, the same table becomes a place to go over the work in progress. Gatherings like this bring managers and the team closer, and make problems at work easier to raise.",
+        "Once a month, the Digital Intelligence Department’s meeting table took on another job: cake, candles, and the colleagues whose birthdays it was. The department manager led the celebration in person.",
+        "Once the candles were out, the talk turned to the work in progress. Moments like this brought managers and the team closer, and made problems at work easier to raise.",
       ],
     },
     photos: [
@@ -121,12 +148,12 @@ const ACTIVITIES = [
     title: { id: "Membaca redaman fiber optic dengan OTDR", en: "Reading fiber optic loss with an OTDR" },
     text: {
       id: [
-        "Kabel fiber optic bisa terlihat baik-baik saja, padahal sinyalnya melemah di tengah jalan. OTDR membantu menemukan di titik mana itu terjadi.",
-        "Dalam pelatihan ini saya belajar memakai OTDR untuk memeriksa redaman pada kabel optik, lewat simulasi pengecekan dan bimbingan langsung dari senior.",
+        "Dari luar, kabel fiber optic bisa terlihat baik-baik saja, padahal sinyalnya melemah di tengah jalan. OTDR membantu menemukan di titik mana masalah itu terjadi.",
+        "Dalam pelatihan ini saya belajar memeriksa redaman kabel optik lewat simulasi, dengan bimbingan langsung dari senior. Garis naik turun di layarnya ternyata sebuah petunjuk, asal tahu cara membacanya.",
       ],
       en: [
-        "A fiber optic cable can look perfectly fine while its signal fades partway along. An OTDR helps find the point where that happens.",
-        "In this training I learned to use an OTDR to check signal loss in optical cable, through simulated checks and direct guidance from a senior colleague.",
+        "From the outside, a fiber optic cable can look perfectly fine while its signal fades partway along. An OTDR helps find the point where that happens.",
+        "In this training I learned to check signal loss in optical cable through simulations, with direct guidance from a senior colleague. The line going up and down on its screen turns out to be a clue, once you know how to read it.",
       ],
     },
     photos: [
@@ -144,12 +171,12 @@ const ACTIVITIES = [
     title: { id: "Idul Adha pertama di tanah rantau", en: "My first Eid al-Adha away from home" },
     text: {
       id: [
-        "Ini Idul Adha pertama saya di Morowali, saat bertugas sebagai Cadangan Keahlian di Departemen Digital Intelligence, PT Dexin Steel Indonesia.",
-        "Takbirnya sama seperti di rumah, hanya kali ini di sebelah saya ada teman-teman seangkatan. Kami datang sebagai rekan satu angkatan, dan pagi itu, di halaman kantor IMIP, rasanya seperti keluarga.",
+        "Idul Adha kali ini saya rayakan di Morowali, untuk pertama kalinya, saat bertugas sebagai Cadangan Keahlian di Departemen Digital Intelligence, PT Dexin Steel Indonesia.",
+        "Takbirnya sama seperti di rumah, hanya kali ini yang berdiri di sebelah saya adalah teman-teman seangkatan. Kami datang ke Morowali sebagai rekan kerja. Pagi itu, di halaman kantor IMIP, rasanya seperti keluarga.",
       ],
       en: [
-        "This was my first Eid al-Adha in Morowali, while I was part of the Cadangan Keahlian (skilled reserve) program in the Digital Intelligence Department at PT Dexin Steel Indonesia.",
-        "The takbir sounded the same as at home, only this time the people beside me were friends from my intake. We arrived as colleagues, and that morning, in front of the IMIP office, it felt like family.",
+        "I celebrated this Eid al-Adha in Morowali, my first one there, while I was part of the Cadangan Keahlian (skilled reserve) program in the Digital Intelligence Department at PT Dexin Steel Indonesia.",
+        "The takbir sounded the same as at home, only this time the people beside me were friends from my intake. We came to Morowali as colleagues. That morning, in front of the IMIP office, it felt like family.",
       ],
     },
     photos: [
