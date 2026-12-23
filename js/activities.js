@@ -10,6 +10,46 @@ const CATEGORIES = {
 
 const ACTIVITIES = [
   {
+    slug: "cctv-fiber-optic",
+    date: "2026-08",
+    cover: 1,
+    category: "work",
+    place: { id: "Morowali, Sulawesi Tengah", en: "Morowali, Central Sulawesi" },
+    title: { id: "Turun ke lapangan: CCTV dan fiber optic", en: "Out in the field: CCTV and fiber optics" },
+    text: {
+      id: [
+        "Tidak semua pekerjaan IT selesai di depan layar. Di area pabrik, saya membantu tim IT lapangan memasang CCTV dan menarik kabel fiber optic.",
+        "Kadang kabelnya lewat jauh di atas kepala, kadang di bawah lantai. Di sini helm, masker, dan sarung tangan sama pentingnya dengan alat kerja.",
+      ],
+      en: [
+        "Not all IT work gets done in front of a screen. Around the plant, I helped the field IT team install CCTV and pull fiber optic cable.",
+        "Sometimes the cable runs high overhead, sometimes under the floor. Out here a helmet, mask, and gloves matter as much as the tools.",
+      ],
+    },
+    photos: [
+      { src: "images/cctv-fiber/lapangan-1.jpg", width: 1600, height: 900, focus: "36% 50%", alt: { id: "Bersama tim IT lapangan di area pabrik", en: "With the field IT team at the plant" } },
+      { src: "images/cctv-fiber/lapangan-2.jpg", width: 1200, height: 1600, focus: "50% 32%", alt: { id: "Ibnu menarik kabel dari bawah lantai pabrik", en: "Ibnu pulling cable from under the plant floor" } },
+      { src: "images/cctv-fiber/lapangan-3.jpg", width: 1200, height: 1600, alt: { id: "Tim bekerja di ketinggian dengan tangga dan sabuk pengaman", en: "The team working at height with a ladder and safety harness" } },
+      { src: "images/cctv-fiber/lapangan-4.jpg", width: 1200, height: 1600, alt: { id: "Mengenakan helm dan masker di area pabrik", en: "Wearing a helmet and mask at the plant" } },
+    ],
+  },
+  {
+    slug: "perbaikan-printer-epson",
+    date: "2026-01-15", // untuk urutan saja: antara pelatihan OTDR dan Imlek 2026, menurut nomor file foto
+    showDate: false,
+    category: "work",
+    place: { id: "Morowali, Sulawesi Tengah", en: "Morowali, Central Sulawesi" },
+    title: { id: "Memperbaiki printer Epson, dari pengecekan sampai testing", en: "Repairing Epson printers, from first check to final test" },
+    text: {
+      id: "Satu printer yang macet bisa menahan pekerjaan banyak orang. Karena itu saya menangani perbaikan printer Epson dari awal sampai akhir: memeriksa sumber masalahnya, membongkar bagian yang perlu dibersihkan atau disetel, lalu mengetesnya sebelum dipakai lagi.",
+      en: "One stuck printer can hold up a lot of people. That is why I handled Epson printer repairs from start to finish: finding the source of the problem, opening up the parts that needed cleaning or adjusting, then testing the printer before it went back into use.",
+    },
+    photos: [
+      { src: "images/printer-epson/printer-1.jpg", width: 1600, height: 1200, alt: { id: "Ibnu membongkar printer Epson di ruang kerja", en: "Ibnu opening up an Epson printer in the workshop" } },
+      { src: "images/printer-epson/printer-2.jpg", width: 1600, height: 1200, alt: { id: "Memeriksa bagian dalam printer Epson L5190", en: "Checking the inside of an Epson L5190 printer" } },
+    ],
+  },
+  {
     slug: "gala-imlek-2026",
     date: "2026-02",
     category: "work",
