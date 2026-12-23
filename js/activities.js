@@ -97,7 +97,8 @@ const ACTIVITIES = [
   },
   {
     slug: "idul-adha-morowali",
-    date: "2025-06-06",
+    date: "2026-05-27",
+    cover: 1,
     category: "community",
     place: { id: "Morowali, Sulawesi Tengah", en: "Morowali, Central Sulawesi" },
     title: { id: "Idul Adha pertama di tanah rantau", en: "My first Eid al-Adha away from home" },
@@ -113,7 +114,7 @@ const ACTIVITIES = [
     },
     photos: [
       { src: "images/idul-adha-2025/idul-adha-1.jpg", width: 1600, height: 1200, alt: { id: "Teman-teman seangkatan berfoto di halaman kantor IMIP", en: "Friends from the same intake in front of the IMIP office" } },
-      { src: "images/idul-adha-2025/idul-adha-2.jpg", width: 1200, height: 1600, alt: { id: "Mengacungkan jempol di depan kantor IMIP", en: "A thumbs up in front of the IMIP office" } },
+      { src: "images/idul-adha-2025/idul-adha-2.jpg", width: 1200, height: 1600, focus: "50% 88%", alt: { id: "Mengacungkan jempol di depan kantor IMIP", en: "A thumbs up in front of the IMIP office" } },
       { src: "images/idul-adha-2025/idul-adha-3.jpg", width: 1200, height: 1600, alt: { id: "Berdua dengan teman seangkatan", en: "With a friend from the same intake" } },
       { src: "images/idul-adha-2025/idul-adha-4.jpg", width: 1200, height: 1600, alt: { id: "Foto bersama di bawah bendera Merah Putih", en: "Group photo under the Indonesian flag" } },
     ],

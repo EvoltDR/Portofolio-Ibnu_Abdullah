@@ -93,6 +93,12 @@ dt { font-weight: 650; }
 .photos.n3.all-tall button, .photos.n3.all-tall button:first-child { grid-area: auto; grid-column: span 2; aspect-ratio: 3 / 4; }
 .photos.n4.all-tall button { aspect-ratio: 3 / 4; }
 .activity:first-child .n4.all-tall { grid-template-columns: repeat(12, 1fr); }
+@media (min-width: 821px) {
+  .activity:first-child .n4:has(.tall):not(.all-tall) { grid-template-columns: 16fr 9fr 9fr 9fr; }
+  .activity:first-child .n4:has(.tall):not(.all-tall) button { grid-column: auto; aspect-ratio: auto; }
+  .activity:first-child .n4:has(.tall):not(.all-tall) button:first-child { aspect-ratio: 4 / 3; }
+  .activity:first-child .n4:has(.tall):not(.all-tall) button:not(:first-child) img { position: absolute; inset: 0; }
+}
 .photos.n5 button:nth-child(n+3) { grid-column: span 2; }
 
 .jobs article { display: grid; grid-template-columns: 1fr 1.7fr; gap: 1rem clamp(2rem, 5vw, 5rem); margin-top: 2.5rem; }
