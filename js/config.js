@@ -1,4 +1,4 @@
-// Isi website (selain galeri foto, yang ada di js/gallery.js) diatur dari file ini.
+// Isi website (selain kegiatan, yang ada di js/activities.js) diatur dari file ini.
 const CONFIG = {
   name: "Ibnu Abdullah",
 
@@ -14,26 +14,16 @@ const CONFIG = {
   // Bahasa saat pertama dibuka: "id" atau "en"
   defaultLang: "id",
 
-  tagline: {
-    id: "IT Support & Hardware. Saya memperbaiki PC dan printer, memasang Windows, serta menyiapkan WiFi dan kabel LAN.",
-    en: "IT Support & Hardware. I repair PCs and printers, install Windows, and set up WiFi and LAN cabling.",
-  },
+  role: { id: "IT Support & Hardware", en: "IT Support & Hardware" },
 
-  // Satu baris = satu paragraf
-  about: {
-    id: [
-      "Saya lulusan S1 Teknik Informatika Universitas Dipa Makassar dengan pengalaman 15 bulan sebagai IT Support di pabrik baja PT Dexin Steel Indonesia, Morowali.",
-      "Saya siap bekerja on-site dan ditempatkan di seluruh Indonesia.",
-    ],
-    en: [
-      "I hold a bachelor’s degree in Informatics Engineering from Universitas Dipa Makassar and spent 15 months in IT support at the PT Dexin Steel Indonesia steel plant in Morowali.",
-      "I am ready to work on-site and to be placed anywhere in Indonesia.",
-    ],
+  intro: {
+    id: "Saya merawat komputer, printer, dan jaringan supaya orang lain bisa terus bekerja. Terakhir 15 bulan di pabrik baja PT Dexin Steel Indonesia, dengan 60+ perbaikan PC.",
+    en: "I keep computers, printers, and networks running so other people can get on with their work. Most recently 15 months at the PT Dexin Steel Indonesia steel plant, with 60+ PC repairs.",
   },
 
   facts: [
-    { label: { id: "Lokasi", en: "Based in" }, value: { id: "Majene, Sulawesi Barat", en: "Majene, West Sulawesi" } },
-    { label: { id: "Pendidikan", en: "Education" }, value: { id: "S1 Teknik Informatika, 2020–2024. IPK 3,71/4,00, Cum Laude", en: "Bachelor of Informatics Engineering, 2020–2024. GPA 3.71/4.00, Cum Laude" } },
+    { label: { id: "Lokasi", en: "Based in" }, value: { id: "Majene, Sulawesi Barat. Siap ditempatkan di seluruh Indonesia", en: "Majene, West Sulawesi. Ready to be placed anywhere in Indonesia" } },
+    { label: { id: "Pendidikan", en: "Education" }, value: { id: "S1 Teknik Informatika, Universitas Dipa Makassar. IPK 3,71/4,00, Cum Laude", en: "Bachelor of Informatics Engineering, Universitas Dipa Makassar. GPA 3.71/4.00, Cum Laude" } },
     { label: { id: "Bahasa", en: "Languages" }, value: { id: "Indonesia (aktif), Inggris (menengah), Mandarin (belajar materi HSK 1–2)", en: "Indonesian (fluent), English (intermediate), Mandarin (studied HSK 1–2 material)" } },
   ],
 
@@ -91,18 +81,12 @@ const CONFIG = {
     { label: { id: "Pemrograman", en: "Programming" }, value: { id: "Python (dasar)", en: "Python (basic)" } },
   ],
 
-  certificates: {
-    id: [
-      "Sertifikat Kompetensi BNSP, Junior Network Administrator. LSP Teknologi Digital, April 2023 (berlaku hingga April 2026)",
-      "Pelatihan VSGA Junior Network Administrator. Kominfo, 24 jam, April 2023",
-      "English Proficiency Test (TOEFL), skor 530. Brighten English, April 2024 (berlaku hingga April 2026)",
-    ],
-    en: [
-      "BNSP Certificate of Competence, Junior Network Administrator. LSP Teknologi Digital, April 2023 (valid until April 2026)",
-      "VSGA Junior Network Administrator training. Kominfo, 24 hours, April 2023",
-      "English Proficiency Test (TOEFL), score 530. Brighten English, April 2024 (valid until April 2026)",
-    ],
-  },
+  education: [
+    { title: { id: "S1 Teknik Informatika (S.Kom.)", en: "Bachelor of Informatics Engineering (S.Kom.)" }, detail: { id: "Universitas Dipa Makassar. IPK 3,71/4,00, Cum Laude", en: "Universitas Dipa Makassar. GPA 3.71/4.00, Cum Laude" }, date: { id: "Oktober 2020 – Februari 2024", en: "October 2020 – February 2024" } },
+    { title: { id: "English Proficiency Test (TOEFL), skor 530", en: "English Proficiency Test (TOEFL), score 530" }, detail: { id: "Brighten English", en: "Brighten English" }, date: { id: "April 2024, berlaku hingga April 2026", en: "April 2024, valid until April 2026" } },
+    { title: { id: "Sertifikat Kompetensi BNSP, Junior Network Administrator", en: "BNSP Certificate of Competence, Junior Network Administrator" }, detail: { id: "LSP Teknologi Digital", en: "LSP Teknologi Digital" }, date: { id: "April 2023, berlaku hingga April 2026", en: "April 2023, valid until April 2026" } },
+    { title: { id: "Pelatihan VSGA Junior Network Administrator", en: "VSGA Junior Network Administrator training" }, detail: { id: "Kominfo, 24 jam", en: "Kominfo, 24 hours" }, date: { id: "April 2023", en: "April 2023" } },
+  ],
 
   // Proyek yang ditulis manual. Repo publik GitHub muncul otomatis setelahnya.
   projects: [
@@ -119,12 +103,8 @@ const CONFIG = {
   ],
 
   contactText: {
-    id: "Ada pertanyaan atau peluang kerja? Silakan hubungi saya.",
-    en: "Have a question or a job opportunity? Get in touch.",
+    id: "Ada lowongan, pekerjaan, atau pertanyaan soal komputer dan jaringan? Kirim email, saya baca sendiri.",
+    en: "Have a vacancy, a job, or a question about computers and networks? Send an email, I read them myself.",
   },
-
-  // Tautan GitHub muncul otomatis.
-  links: [
-    { label: "ibnua846@gmail.com", url: "mailto:ibnua846@gmail.com" },
-  ],
+  email: "ibnua846@gmail.com",
 };

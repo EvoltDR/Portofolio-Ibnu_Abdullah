@@ -4,8 +4,8 @@ Website portofolio pribadi dua bahasa (Indonesia dan Inggris). HTML, CSS, dan Ja
 
 ## Mengubah isi
 
-- `js/config.js`: nama, cerita, pengalaman, keahlian, sertifikasi, proyek, dan tautan.
-- `js/gallery.js`: galeri foto. Simpan foto di `images/<nama-kegiatan>/`, lalu tambahkan satu blok di paling atas daftar.
+- `js/config.js`: nama, cerita, pengalaman, keahlian, pendidikan, proyek, dan email.
+- `js/activities.js`: kegiatan. Simpan foto di `images/<nama-kegiatan>/`, lalu tambahkan satu blok. Urutannya otomatis dari tanggal terbaru, dan tiap kegiatan punya tautan sendiri (`#slug`).
 
 Repo publik di akun `githubUsername` tampil otomatis di bagian Proyek.
 

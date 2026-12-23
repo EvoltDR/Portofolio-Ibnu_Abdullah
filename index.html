@@ -3,13 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ibnu Abdullah | Portofolio</title>
-  <meta name="description" content="Portofolio Ibnu Abdullah, IT Support &amp; Hardware">
-  <meta name="theme-color" content="#ff9ccb">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><path fill='%230b4f3c' d='M0 0h10v10H0z'/><path fill='%23ff9ccb' d='M0 10A10 10 0 0 1 10 0v10z'/></svg>">
+  <title>Ibnu Abdullah | IT Support & Hardware</title>
+  <meta name="description" content="Profil profesional Ibnu Abdullah, IT Support & Hardware: kegiatan, pengalaman kerja, keahlian, dan proyek.">
+  <meta name="theme-color" content="#f7941d">
+  <link rel="canonical" href="https://evoltdr.github.io/Portofolio-Ibnu_Abdullah/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ibnu Abdullah, IT Support & Hardware">
+  <meta property="og:description" content="Kegiatan, pengalaman kerja, keahlian, dan proyek.">
+  <meta property="og:url" content="https://evoltdr.github.io/Portofolio-Ibnu_Abdullah/">
+  <meta property="og:image" content="https://evoltdr.github.io/Portofolio-Ibnu_Abdullah/images/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path fill='%23f7941d' d='M0 0h20v9H0z'/><path fill='%23e6ebe8' d='M0 9h20v3H0z'/><path fill='%231d5748' d='M0 12h20v8H0z'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..125,500..900&family=Instrument+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -17,10 +24,10 @@
 
   <header class="top">
     <nav aria-label="Menu">
-      <a href="#about" data-t="navAbout"></a>
+      <a href="#activities" data-t="activities"></a>
       <a href="#experience" data-t="navExperience"></a>
-      <a href="#projects" data-t="navProjects"></a>
-      <a href="#gallery" data-t="navGallery"></a>
+      <a href="#skills" data-t="skills"></a>
+      <a href="#projects" data-t="projects"></a>
       <a href="#contact" data-t="navContact"></a>
     </nav>
     <div class="lang" role="group" aria-label="Bahasa / Language">
@@ -31,65 +38,88 @@
 
   <main id="main">
     <section class="hero">
-      <h1 id="name"></h1>
-      <div class="hero-row">
-        <p class="tagline" id="tagline"></p>
-        <button type="button" class="button" id="shuffle" data-t="shuffle"></button>
+      <div class="hero-text">
+        <h1 id="name"></h1>
+        <p class="role" id="role"></p>
+        <p id="intro"></p>
+        <p class="actions">
+          <a class="button" data-email data-t="emailMe"></a>
+          <a class="plain" data-github>GitHub</a>
+        </p>
       </div>
-      <div class="tiles" id="tiles" aria-hidden="true"></div>
+      <div class="tape" aria-hidden="true"></div>
+      <div class="hero-facts"><dl id="facts"></dl></div>
+      <a class="latest" id="latest"></a>
     </section>
 
-    <section class="about" id="about">
-      <h2 data-t="aboutTitle"></h2>
-      <div>
-        <div class="prose" id="about-text"></div>
-        <dl id="facts"></dl>
+    <section id="activities">
+      <div class="head">
+        <h2 data-t="activities"></h2>
+        <div class="filters" id="filters" role="group" hidden></div>
       </div>
+      <div id="feed"></div>
+      <button type="button" class="button" id="more" data-t="more" hidden></button>
     </section>
 
-    <section class="experience" id="experience">
-      <h2 data-t="experienceTitle"></h2>
+    <section class="tinted" id="experience">
+      <h2 data-t="experience"></h2>
       <div class="jobs" id="jobs"></div>
     </section>
 
-    <section class="skills" id="skills">
+    <section class="split" id="skills">
       <div>
-        <h2 data-t="skillsTitle"></h2>
+        <h2 data-t="skills"></h2>
         <dl id="skill-list"></dl>
       </div>
       <div>
-        <h2 data-t="certificatesTitle"></h2>
-        <ul class="certificates" id="certificates"></ul>
+        <h2 data-t="education"></h2>
+        <ul class="rows" id="education"></ul>
       </div>
     </section>
 
-    <section class="projects" id="projects">
-      <div class="section-head">
-        <h2 data-t="projectsTitle"></h2>
-        <a class="button" id="all-repos" data-t="allRepos" hidden></a>
-      </div>
-      <p class="status" id="status" role="status"></p>
-      <ul class="cards" id="cards"></ul>
-    </section>
-
-    <section class="gallery" id="gallery">
-      <h2 data-t="galleryTitle"></h2>
-      <div id="albums"></div>
+    <section class="tinted" id="projects">
+      <h2 data-t="projects"></h2>
+      <ul class="rows projects" id="project-list"></ul>
     </section>
 
     <section class="contact" id="contact">
-      <h2 data-t="contactTitle"></h2>
-      <p id="contact-text"></p>
-      <ul class="links" id="links"></ul>
+      <div>
+        <h2 data-t="contact"></h2>
+        <p id="contact-text"></p>
+        <p><a class="address" id="address" data-email></a></p>
+        <p><a class="plain" data-github>GitHub</a></p>
+      </div>
+      <svg class="lan" id="lan" viewBox="0 0 560 260" aria-hidden="true">
+        <rect x="372" y="34" width="188" height="192" rx="10" fill="#12231f"/>
+        <rect x="372" y="34" width="188" height="16" rx="8" fill="#2c443d"/>
+        <path d="M392 82h110v18h22v60h-22v18H392z" fill="#050b09"/>
+        <path d="M502 108h14M502 116h14M502 124h14M502 132h14M502 140h14M502 148h14" stroke="#d9a53a" stroke-width="3"/>
+        <circle class="led" cx="400" cy="204" r="7"/><circle class="led two" cx="424" cy="204" r="7"/>
+        <g class="plug">
+          <path d="M-190 620C-190 250-60 130 176 130" fill="none" stroke="#c96f08" stroke-width="26"/>
+          <path d="M-196 620C-196 244-60 124 176 124" fill="none" stroke="#ffb454" stroke-width="7"/>
+          <path d="M170 106h52v48h-52z" fill="#c96f08"/>
+          <path d="M216 90h106v80H216z" fill="#e6ebe8"/><path d="M216 146h106v24H216z" fill="#b9c4bf"/>
+          <path d="M228 90l66-16v16z" fill="#fff"/>
+          <path d="M262 100h60M262 109h60M262 118h60M262 127h60M262 136h60" stroke="#d9a53a" stroke-width="4"/>
+        </g>
+      </svg>
     </section>
   </main>
 
-  <noscript><p class="noscript">Aktifkan JavaScript untuk melihat halaman ini. / Please enable JavaScript to view this page.</p></noscript>
+  <dialog id="viewer">
+    <figure><img id="viewer-image" alt=""><figcaption id="viewer-caption"></figcaption></figure>
+    <button type="button" id="viewer-prev">‹</button>
+    <button type="button" id="viewer-next">›</button>
+    <button type="button" id="viewer-close">×</button>
+  </dialog>
+
+  <noscript><p>Aktifkan JavaScript untuk melihat halaman ini. / Please enable JavaScript to view this page.</p></noscript>
 
   <script src="js/config.js"></script>
-  <script src="js/gallery.js"></script>
-  <script src="js/tiles.js"></script>
+  <script src="js/activities.js"></script>
   <script src="js/projects.js"></script>
+  <script src="js/viewer.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
